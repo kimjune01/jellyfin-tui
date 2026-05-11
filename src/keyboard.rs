@@ -391,7 +391,7 @@ impl App {
         let timeout = match idle_ms {
             0..=300 => Duration::from_millis(0),
             301..=2000 => Duration::from_millis(2),
-            _ => Duration::from_millis(5),
+            _ => Duration::from_millis(20),
         };
 
         while event::poll(timeout)? {

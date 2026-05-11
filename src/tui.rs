@@ -1782,7 +1782,7 @@ impl App {
         } else {
             // ratatui is an immediate mode tui which is cute, but it will be heavy on the cpu
             // we use a dirty draw flag and thread::sleep to throttle the bool check a bit
-            tokio::time::sleep(Duration::from_millis(2)).await;
+            tokio::time::sleep(Duration::from_millis(33)).await;
         }
 
         Ok(())
